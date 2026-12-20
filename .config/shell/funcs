@@ -29,7 +29,7 @@ r() {
 git() {
   # without arguments run git status
   if [[ $# -eq 0 ]]; then
-    command git status
+    command git status --short --branch
     return
   fi
 
